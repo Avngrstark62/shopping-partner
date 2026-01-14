@@ -7,8 +7,7 @@
 #
 #  Thank you users! We ❤️ you! - 🌻
 
-"""shopping-partner - An Bindu Agent.
-"""
+"""shopping-partner - An Bindu Agent."""
 
 from shopping_partner.__version__ import __version__
 from shopping_partner.main import (
