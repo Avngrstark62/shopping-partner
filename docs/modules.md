@@ -1,0 +1,1 @@
+::: shopping_partner.main
